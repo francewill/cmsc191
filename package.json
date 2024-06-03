@@ -13,9 +13,9 @@
     "rewire": "^6.0.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build-js": "node ./scripts/build-no-chunks.js",
-    "build": "npm run build-js",
+    "start": "node init && react-scripts start",
+    "build-js": "node init && node ./scripts/build-no-chunks.js",
+    "build": "node init && npm run build-js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
